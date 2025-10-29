@@ -1,0 +1,31 @@
+# Node dependencies
+node_modules/
+
+# Package lock file (optional to ignore — include if you prefer reproducible builds)
+package-lock.json
+
+# TypeScript build output
+dist/
+build/
+out/
+
+# Compiled JavaScript files (since your folders contain both .ts and .js)
+# **/*.js
+**/*.js.map
+
+# TypeScript incremental build info
+*.tsbuildinfo
+
+# Logs
+logs/
+*.log
+
+# Environment files
+.env
+.env.local
+
+# OS / Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
